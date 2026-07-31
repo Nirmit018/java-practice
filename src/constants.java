@@ -23,5 +23,11 @@ public class constants {
       //  Multi-line: /* comment */
       //  Documentation: /** comment */ (used by Javadoc)
 
+//      to combine string with integer use the + sign and not the comma sign
+        int age = 20;
+        System.out.println("Age: " +age);
+
+
+
     }
 }
